@@ -1,0 +1,14 @@
+on:
+  push:
+    brances: [main]
+  release:
+    types: [published]
+
+
+permissions:
+  contents: read
+  packages: write
+
+tags: |
+  type=ref,event=branch
+  type=semver,pattern={{version}}
