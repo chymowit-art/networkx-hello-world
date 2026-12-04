@@ -7,3 +7,6 @@ RUN pip install --no-cache-dir -r /tmp/requirements.txt
 
 # Set working directory
 WORKDIR /workspace
+
+COPY cmu_campus_network.py
+CMD ["python","cmu_campus_network.py"]
